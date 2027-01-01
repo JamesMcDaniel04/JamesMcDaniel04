@@ -30,13 +30,13 @@
 
 <table>
   <tr>
-    <td width="48%" valign="middle" align="center">
+    <td width="45%" valign="middle" align="center">
       <a href="https://www.trysublime.io/">
-        <img src="./assets/sublime.jpg" width="100%" alt="Sublime website"/>
+        <img src="https://image.thum.io/get/width/800/crop/675/noanimate/https://www.trysublime.io/" width="380" alt="Sublime Website"/>
       </a>
     </td>
-    <td width="52%" valign="middle">
-      <h2>Sublime</h2>
+    <td width="55%" valign="middle">
+      <h3>Sublime</h3>
       <strong>The real-time context layer for AI agents.</strong>
       <p>
         An autonomous execution platform that connects meetings,
@@ -55,18 +55,19 @@
       <code>Automation</code>
       <br/><br/>
       <a href="https://www.trysublime.io/">
-        <img src="https://img.shields.io/badge/Explore_Sublime-18181B?style=for-the-badge" alt="Explore Sublime"/>
+        <img src="https://img.shields.io/badge/Explore_Sublime-18181B?style=for-the-badge&logoColor=white" alt="Explore Sublime"/>
       </a>
     </td>
   </tr>
+
   <tr>
-    <td width="48%" valign="middle" align="center">
+    <td width="45%" valign="middle" align="center">
       <a href="https://www.estimoto.io/">
-        <img src="./assets/estimoto.jpg" width="100%" alt="Estimoto website"/>
+        <img src="https://image.thum.io/get/width/800/crop/675/noanimate/https://www.estimoto.io/" width="380" alt="Estimoto Website"/>
       </a>
     </td>
-    <td width="52%" valign="middle">
-      <h2>Estimoto</h2>
+    <td width="55%" valign="middle">
+      <h3>Estimoto</h3>
       <strong>AI-powered automotive repair infrastructure.</strong>
       <p>
         An intelligent platform transforming collision and
@@ -85,18 +86,19 @@
       <code>Multimodal AI</code>
       <br/><br/>
       <a href="https://www.estimoto.io/">
-        <img src="https://img.shields.io/badge/Explore_Estimoto-2563EB?style=for-the-badge" alt="Explore Estimoto"/>
+        <img src="https://img.shields.io/badge/Explore_Estimoto-2563EB?style=for-the-badge&logoColor=white" alt="Explore Estimoto"/>
       </a>
     </td>
   </tr>
+
   <tr>
-    <td width="48%" valign="middle" align="center">
+    <td width="45%" valign="middle" align="center">
       <a href="https://www.joinfloor.app/">
-        <img src="./assets/floor.jpg" width="100%" alt="Floor App website"/>
+        <img src="https://image.thum.io/get/width/800/crop/675/noanimate/https://www.joinfloor.app/" width="380" alt="Floor App Website"/>
       </a>
     </td>
-    <td width="52%" valign="middle">
-      <h2>Floor App</h2>
+    <td width="55%" valign="middle">
+      <h3>Floor App</h3>
       <strong>Discover. Connect. Grow.</strong>
       <p>
         A community-driven professional networking platform
@@ -115,7 +117,7 @@
       <code>Social Networking</code>
       <br/><br/>
       <a href="https://www.joinfloor.app/">
-        <img src="https://img.shields.io/badge/Explore_Floor-059669?style=for-the-badge" alt="Explore Floor"/>
+        <img src="https://img.shields.io/badge/Explore_Floor-059669?style=for-the-badge&logoColor=white" alt="Explore Floor"/>
       </a>
     </td>
   </tr>
@@ -221,19 +223,53 @@
 <h2>🎓 AI & Machine Learning Certifications</h2>
 
 <details>
-  <summary><strong>View certifications and professional credentials</strong></summary>
+  <summary>
+    <strong>View certifications and professional credentials</strong>
+  </summary>
 
   <br/>
 
   <ul>
-    <li><a href="https://www.coursera.org/account/accomplishments/verify/5TPAAVAO04MD">IBM — Generative AI with LLMs</a></li>
-    <li><a href="https://www.coursera.org/account/accomplishments/verify/7BXQ47W3WVW7">Vanderbilt — Prompt Engineering for ChatGPT</a></li>
-    <li><a href="https://www.coursera.org/account/accomplishments/verify/X8ZEL6TS9RJ5">DeepLearning.AI — LangChain for LLM App Development</a></li>
-    <li><a href="https://www.coursera.org/account/accomplishments/verify/RY35C154EBBF">DeepLearning.AI — Build LLM Apps with LangChain</a></li>
-    <li><a href="https://www.coursera.org/account/accomplishments/specialization/1UEV3S2F7150">DeepLearning.AI — Generative AI Specialization</a></li>
-    <li><a href="https://www.coursera.org/account/accomplishments/verify/T7YTXFUUI420">Google Cloud — Generative AI Studio</a></li>
-    <li><a href="https://www.credly.com/badges/c6a24a9e-d054-46d3-ad06-d7704f07e73c/linked_in_profile">Google Cloud — Cloud Digital Leader</a></li>
-    <li><a href="https://www.udemy.com/certificate/UC-e2b9886d-2e4e-4183-a815-bf19f3b23615/">Udemy — Python for Machine Learning</a></li>
+    <li>
+      <a href="https://www.coursera.org/account/accomplishments/verify/5TPAAVAO04MD">
+        IBM — Generative AI with LLMs
+      </a>
+    </li>
+    <li>
+      <a href="https://www.coursera.org/account/accomplishments/verify/7BXQ47W3WVW7">
+        Vanderbilt — Prompt Engineering for ChatGPT
+      </a>
+    </li>
+    <li>
+      <a href="https://www.coursera.org/account/accomplishments/verify/X8ZEL6TS9RJ5">
+        DeepLearning.AI — LangChain for LLM App Development
+      </a>
+    </li>
+    <li>
+      <a href="https://www.coursera.org/account/accomplishments/verify/RY35C154EBBF">
+        DeepLearning.AI — Build LLM Apps with LangChain
+      </a>
+    </li>
+    <li>
+      <a href="https://www.coursera.org/account/accomplishments/specialization/1UEV3S2F7150">
+        DeepLearning.AI — Generative AI Specialization
+      </a>
+    </li>
+    <li>
+      <a href="https://www.coursera.org/account/accomplishments/verify/T7YTXFUUI420">
+        Google Cloud — Generative AI Studio
+      </a>
+    </li>
+    <li>
+      <a href="https://www.credly.com/badges/c6a24a9e-d054-46d3-ad06-d7704f07e73c/linked_in_profile">
+        Google Cloud — Cloud Digital Leader
+      </a>
+    </li>
+    <li>
+      <a href="https://www.udemy.com/certificate/UC-e2b9886d-2e4e-4183-a815-bf19f3b23615/">
+        Udemy — Python for Machine Learning
+      </a>
+    </li>
   </ul>
 
 </details>
