@@ -17,8 +17,8 @@
   <a href="https://www.estimoto.io/">
     <img src="https://img.shields.io/badge/Estimoto-2563EB?style=for-the-badge" alt="Estimoto"/>
   </a>
-  <a href="https://www.joinfloor.app/">
-    <img src="https://img.shields.io/badge/Floor_App-059669?style=for-the-badge" alt="Floor App"/>
+  <a href="https://getmonora.io/">
+    <img src="https://img.shields.io/badge/Monora-4F46E5?style=for-the-badge" alt="Monora"/>
   </a>
 
 </div>
@@ -92,31 +92,31 @@
 
   <tr>
     <td width="45%" valign="middle" align="center">
-      <a href="https://www.joinfloor.app/">
-        <img src="https://image.thum.io/get/width/800/crop/675/noanimate/https://www.joinfloor.app/" width="380" alt="Floor App Website"/>
+      <a href="https://getmonora.io/">
+        <img src="./monora.webp" width="380" alt="Monora observability platform website"/>
       </a>
     </td>
     <td width="55%" valign="middle">
-      <h3>Floor App</h3>
-      <strong>Discover. Connect. Grow.</strong>
+      <h3>Monora</h3>
+      <strong>AI observability &amp; agent trust infrastructure.</strong>
       <p>
-        A community-driven professional networking platform
-        designed to help technology professionals discover
-        opportunities, build meaningful relationships, and
-        grow their professional networks.
+        A platform for monitoring, debugging, and evaluating
+        AI systems and MCP servers through real-time traces,
+        analytics, and operational insights.
       </p>
       <ul>
-        <li>Professional community and networking</li>
-        <li>Opportunity discovery</li>
-        <li>Virtual events and community spaces</li>
-        <li>Cross-platform mobile experience</li>
+        <li>Multi-provider LLM and agent execution tracing</li>
+        <li>Hierarchical spans and real-time monitoring</li>
+        <li>Cost, latency, and performance analytics</li>
+        <li>PII protection and multi-tenant observability</li>
       </ul>
-      <code>Flutter</code>
-      <code>Mobile</code>
-      <code>Social Networking</code>
+      <code>MCP</code>
+      <code>Observability</code>
+      <code>AI Governance</code>
+      <code>TypeScript</code>
       <br/><br/>
-      <a href="https://www.joinfloor.app/">
-        <img src="https://img.shields.io/badge/Explore_Floor-059669?style=for-the-badge&logoColor=white" alt="Explore Floor"/>
+      <a href="https://getmonora.io/">
+        <img src="https://img.shields.io/badge/Explore_Monora-4F46E5?style=for-the-badge&logoColor=white" alt="Explore Monora"/>
       </a>
     </td>
   </tr>
