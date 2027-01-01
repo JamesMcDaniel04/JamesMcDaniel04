@@ -1,7 +1,6 @@
 <div align="center">
 
   <h1>Hey, I'm James McDaniel 👋</h1>
-
   <h3>AI Engineer · Founder · Full-Stack Developer</h3>
 
   <p>
@@ -63,7 +62,7 @@
   <tr>
     <td width="45%" valign="middle" align="center">
       <a href="https://www.estimoto.io/">
-        <img src="https://image.thum.io/get/width/800/crop/675/noanimate/https://www.estimoto.io/" width="380" alt="Estimoto Website"/>
+        <img src="./estimoto.webp" width="380" alt="Estimoto Website"/>
       </a>
     </td>
     <td width="55%" valign="middle">
@@ -230,46 +229,14 @@
   <br/>
 
   <ul>
-    <li>
-      <a href="https://www.coursera.org/account/accomplishments/verify/5TPAAVAO04MD">
-        IBM — Generative AI with LLMs
-      </a>
-    </li>
-    <li>
-      <a href="https://www.coursera.org/account/accomplishments/verify/7BXQ47W3WVW7">
-        Vanderbilt — Prompt Engineering for ChatGPT
-      </a>
-    </li>
-    <li>
-      <a href="https://www.coursera.org/account/accomplishments/verify/X8ZEL6TS9RJ5">
-        DeepLearning.AI — LangChain for LLM App Development
-      </a>
-    </li>
-    <li>
-      <a href="https://www.coursera.org/account/accomplishments/verify/RY35C154EBBF">
-        DeepLearning.AI — Build LLM Apps with LangChain
-      </a>
-    </li>
-    <li>
-      <a href="https://www.coursera.org/account/accomplishments/specialization/1UEV3S2F7150">
-        DeepLearning.AI — Generative AI Specialization
-      </a>
-    </li>
-    <li>
-      <a href="https://www.coursera.org/account/accomplishments/verify/T7YTXFUUI420">
-        Google Cloud — Generative AI Studio
-      </a>
-    </li>
-    <li>
-      <a href="https://www.credly.com/badges/c6a24a9e-d054-46d3-ad06-d7704f07e73c/linked_in_profile">
-        Google Cloud — Cloud Digital Leader
-      </a>
-    </li>
-    <li>
-      <a href="https://www.udemy.com/certificate/UC-e2b9886d-2e4e-4183-a815-bf19f3b23615/">
-        Udemy — Python for Machine Learning
-      </a>
-    </li>
+    <li><a href="https://www.coursera.org/account/accomplishments/verify/5TPAAVAO04MD">IBM — Generative AI with LLMs</a></li>
+    <li><a href="https://www.coursera.org/account/accomplishments/verify/7BXQ47W3WVW7">Vanderbilt — Prompt Engineering for ChatGPT</a></li>
+    <li><a href="https://www.coursera.org/account/accomplishments/verify/X8ZEL6TS9RJ5">DeepLearning.AI — LangChain for LLM App Development</a></li>
+    <li><a href="https://www.coursera.org/account/accomplishments/verify/RY35C154EBBF">DeepLearning.AI — Build LLM Apps with LangChain</a></li>
+    <li><a href="https://www.coursera.org/account/accomplishments/specialization/1UEV3S2F7150">DeepLearning.AI — Generative AI Specialization</a></li>
+    <li><a href="https://www.coursera.org/account/accomplishments/verify/T7YTXFUUI420">Google Cloud — Generative AI Studio</a></li>
+    <li><a href="https://www.credly.com/badges/c6a24a9e-d054-46d3-ad06-d7704f07e73c/linked_in_profile">Google Cloud — Cloud Digital Leader</a></li>
+    <li><a href="https://www.udemy.com/certificate/UC-e2b9886d-2e4e-4183-a815-bf19f3b23615/">Udemy — Python for Machine Learning</a></li>
   </ul>
 
 </details>
